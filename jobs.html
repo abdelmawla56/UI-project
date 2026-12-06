@@ -3,62 +3,54 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Browse Jobs - RAK TECH</title>
+  <title>Job Board - RAK TECH</title>
   <meta name="description" content="Browse and filter developer jobs and internships.">
   <link rel="stylesheet" href="css/tailwind.css">
 </head>
 <body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col font-sans">
 
-  <!-- Simple Navigation Bar -->
-  <header class="bg-slate-800 border-b border-slate-700 sticky top-0 z-30">
-    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
-      <a href="index.html" class="flex items-center gap-2 text-xl font-bold text-white hover:text-sky-400">
-        <span class="w-8 h-8 rounded-lg bg-sky-500 text-slate-900 flex items-center justify-center font-black">R</span>
-        <span>RAK <span class="text-sky-400">TECH</span></span>
+  <header class="bg-slate-900/90 backdrop-blur border-b border-slate-800 sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2.5 text-white font-bold text-lg">
+        <span class="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold text-sm">RT</span>
+        <span>RAK <span class="text-indigo-400">TECH</span></span>
       </a>
 
-      <nav aria-label="Main Navigation" class="flex flex-wrap items-center gap-3 sm:gap-6 text-sm text-slate-300">
-        <a href="index.html" class="hover:text-white">Home</a>
-        <a href="dashboard.html" class="hover:text-white">Dashboard</a>
-        <a href="jobs.html" class="text-sky-400 font-semibold">Job Board</a>
-        <a href="pipeline.html" class="hover:text-white">Pipeline</a>
-        <a href="add-application.html" class="hover:text-white">Add Job</a>
-        <a href="profile-settings.html" class="hover:text-white">Profile</a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+        <a href="index.html" class="hover:text-white transition">Home</a>
+        <a href="dashboard.html" class="hover:text-white transition">Dashboard</a>
+        <a href="jobs.html" class="text-indigo-400 font-medium">Job Board</a>
+        <a href="pipeline.html" class="hover:text-white transition">Pipeline</a>
+        <a href="profile-settings.html" class="hover:text-white transition">Profile</a>
       </nav>
 
-      <div class="flex items-center gap-2">
-        <a href="add-application.html" class="px-3 py-1.5 text-xs font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 rounded-lg">
-          + Post Job
+      <div class="flex items-center gap-3">
+        <a href="add-application.html" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium rounded-lg transition">
+          + Add Job
         </a>
       </div>
     </div>
   </header>
 
-  <!-- Job Board Main Content -->
   <main class="flex-1 max-w-6xl mx-auto w-full px-4 py-8">
-
-    <!-- Page Header & Search Bar -->
     <div class="mb-8">
       <h1 class="text-2xl sm:text-3xl font-bold text-white mb-2">Developer Job Board</h1>
       <p class="text-sm text-slate-400 mb-6">Find junior, frontend, and full-stack software opportunities</p>
 
-      <!-- Search & Filters Container -->
-      <div class="p-4 bg-slate-800 rounded-xl border border-slate-700 flex flex-col md:flex-row gap-4 items-center">
-        <!-- Search Input -->
+      <div class="p-4 bg-slate-800/60 border border-slate-700/80 rounded-xl flex flex-col md:flex-row gap-3 items-center">
         <div class="w-full md:flex-1">
           <label for="search-input" class="sr-only">Search jobs</label>
           <input 
             type="text" 
             id="search-input" 
             placeholder="Search by title, technology, or company..." 
-            class="w-full px-4 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500"
+            class="w-full px-4 py-2.5 bg-slate-900/90 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition"
           >
         </div>
 
-        <!-- Filter Selects -->
         <div class="w-full md:w-auto flex flex-wrap gap-2">
           <label for="filter-type" class="sr-only">Filter by job type</label>
-          <select id="filter-type" class="px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-xs text-slate-300">
+          <select id="filter-type" class="px-3 py-2.5 bg-slate-900/90 border border-slate-700 rounded-lg text-xs text-slate-300 focus:outline-none focus:border-indigo-500">
             <option>All Types</option>
             <option>Full-Time</option>
             <option>Internship</option>
@@ -66,141 +58,131 @@
           </select>
 
           <label for="filter-location" class="sr-only">Filter by location</label>
-          <select id="filter-location" class="px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-xs text-slate-300">
+          <select id="filter-location" class="px-3 py-2.5 bg-slate-900/90 border border-slate-700 rounded-lg text-xs text-slate-300 focus:outline-none focus:border-indigo-500">
             <option>All Locations</option>
             <option>Remote</option>
             <option>Cairo, EG</option>
-            <option>Dubai, UAE</option>
+            <option>Giza, EG</option>
+            <option>Alexandria, EG</option>
           </select>
 
-          <button type="button" class="px-4 py-2 text-xs font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 rounded-lg">
+          <button type="button" class="px-4 py-2.5 text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition">
             Filter
           </button>
         </div>
       </div>
     </div>
 
-    <!-- Job Cards List (Overview) -->
-    <section aria-label="Available Jobs List" class="space-y-4">
-
-      <!-- Job Item 1 -->
-      <article class="p-5 bg-slate-800 rounded-xl border border-slate-700 hover:border-slate-600 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+    <section class="space-y-4">
+      <article class="p-5 bg-slate-800/60 border border-slate-700/80 rounded-xl hover:border-slate-600 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <div class="flex items-center gap-2 mb-1">
-            <span class="text-xs font-semibold px-2 py-0.5 rounded bg-sky-500/10 text-sky-400 border border-sky-500/20">Stripe</span>
-            <span class="text-xs text-slate-400">• Remote (EMEA)</span>
-            <span class="text-xs text-emerald-400 font-medium">• $65k - $80k</span>
+          <div class="flex items-center gap-2 mb-1.5 flex-wrap">
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">Stripe</span>
+            <span class="text-xs text-slate-400">&bull; Remote (EMEA)</span>
+            <span class="text-xs text-emerald-400 font-medium">&bull; 280,000 – 345,000 ج.م / سنة</span>
           </div>
           <h2 class="text-lg font-bold text-white">Junior Frontend Engineer</h2>
-          <p class="text-xs text-slate-400 mt-1">Build accessible, pixel-perfect user interfaces with HTML5, Tailwind CSS, and React.</p>
+          <p class="text-xs text-slate-400 mt-1 leading-relaxed">Build accessible, pixel-perfect user interfaces with HTML5, Tailwind CSS, and React.</p>
           <div class="flex flex-wrap gap-1.5 mt-3">
-            <span class="px-2 py-0.5 rounded text-[11px] bg-slate-900 text-slate-300">Tailwind CSS</span>
-            <span class="px-2 py-0.5 rounded text-[11px] bg-slate-900 text-slate-300">JavaScript</span>
-            <span class="px-2 py-0.5 rounded text-[11px] bg-slate-900 text-slate-300">React</span>
+            <span class="px-2.5 py-0.5 rounded text-xs bg-slate-900 border border-slate-700/80 text-slate-300">Tailwind CSS</span>
+            <span class="px-2.5 py-0.5 rounded text-xs bg-slate-900 border border-slate-700/80 text-slate-300">JavaScript</span>
+            <span class="px-2.5 py-0.5 rounded text-xs bg-slate-900 border border-slate-700/80 text-slate-300">React</span>
           </div>
         </div>
-        <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
+        <div class="flex sm:flex-col items-center sm:items-end justify-between gap-3 shrink-0">
           <span class="text-xs text-slate-400">Posted 2d ago</span>
-          <a href="job-details.html" class="px-4 py-2 text-xs font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 rounded-lg">
+          <a href="job-details.html" class="px-4 py-2 text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition">
             View Details
           </a>
         </div>
       </article>
 
-      <!-- Job Item 2 -->
-      <article class="p-5 bg-slate-800 rounded-xl border border-slate-700 hover:border-slate-600 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <article class="p-5 bg-slate-800/60 border border-slate-700/80 rounded-xl hover:border-slate-600 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <div class="flex items-center gap-2 mb-1">
-            <span class="text-xs font-semibold px-2 py-0.5 rounded bg-sky-500/10 text-sky-400 border border-sky-500/20">Shopify</span>
-            <span class="text-xs text-slate-400">• Hybrid (Cairo)</span>
-            <span class="text-xs text-emerald-400 font-medium">• $55k - $70k</span>
+          <div class="flex items-center gap-2 mb-1.5 flex-wrap">
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">Shopify</span>
+            <span class="text-xs text-slate-400">&bull; Hybrid (Cairo)</span>
+            <span class="text-xs text-emerald-400 font-medium">&bull; 237,000 – 302,000 ج.م / سنة</span>
           </div>
           <h2 class="text-lg font-bold text-white">Full Stack Web Developer</h2>
-          <p class="text-xs text-slate-400 mt-1">Develop scalable merchant web apps and dashboards using modern frontend stacks.</p>
+          <p class="text-xs text-slate-400 mt-1 leading-relaxed">Develop scalable merchant web apps and dashboards using modern frontend stacks.</p>
           <div class="flex flex-wrap gap-1.5 mt-3">
-            <span class="px-2 py-0.5 rounded text-[11px] bg-slate-900 text-slate-300">HTML5</span>
-            <span class="px-2 py-0.5 rounded text-[11px] bg-slate-900 text-slate-300">Node.js</span>
-            <span class="px-2 py-0.5 rounded text-[11px] bg-slate-900 text-slate-300">Tailwind</span>
+            <span class="px-2.5 py-0.5 rounded text-xs bg-slate-900 border border-slate-700/80 text-slate-300">HTML5</span>
+            <span class="px-2.5 py-0.5 rounded text-xs bg-slate-900 border border-slate-700/80 text-slate-300">Node.js</span>
+            <span class="px-2.5 py-0.5 rounded text-xs bg-slate-900 border border-slate-700/80 text-slate-300">Tailwind</span>
           </div>
         </div>
-        <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
+        <div class="flex sm:flex-col items-center sm:items-end justify-between gap-3 shrink-0">
           <span class="text-xs text-slate-400">Posted 3d ago</span>
-          <a href="job-details.html" class="px-4 py-2 text-xs font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 rounded-lg">
+          <a href="job-details.html" class="px-4 py-2 text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition">
             View Details
           </a>
         </div>
       </article>
 
-      <!-- Job Item 3 -->
-      <article class="p-5 bg-slate-800 rounded-xl border border-slate-700 hover:border-slate-600 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <article class="p-5 bg-slate-800/60 border border-slate-700/80 rounded-xl hover:border-slate-600 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <div class="flex items-center gap-2 mb-1">
-            <span class="text-xs font-semibold px-2 py-0.5 rounded bg-sky-500/10 text-sky-400 border border-sky-500/20">Vercel</span>
-            <span class="text-xs text-slate-400">• Remote (Global)</span>
-            <span class="text-xs text-emerald-400 font-medium">• $75k - $95k</span>
+          <div class="flex items-center gap-2 mb-1.5 flex-wrap">
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">Vercel</span>
+            <span class="text-xs text-slate-400">&bull; Remote (Global)</span>
+            <span class="text-xs text-emerald-400 font-medium">&bull; 323,000 – 410,000 ج.م / سنة</span>
           </div>
           <h2 class="text-lg font-bold text-white">UI/UX Web Engineer</h2>
-          <p class="text-xs text-slate-400 mt-1">Design responsive components, clean animations, and accessible design system tokens.</p>
+          <p class="text-xs text-slate-400 mt-1 leading-relaxed">Design responsive components, clean animations, and accessible design system tokens.</p>
           <div class="flex flex-wrap gap-1.5 mt-3">
-            <span class="px-2 py-0.5 rounded text-[11px] bg-slate-900 text-slate-300">UI Design</span>
-            <span class="px-2 py-0.5 rounded text-[11px] bg-slate-900 text-slate-300">Accessibility</span>
-            <span class="px-2 py-0.5 rounded text-[11px] bg-slate-900 text-slate-300">CSS3</span>
+            <span class="px-2.5 py-0.5 rounded text-xs bg-slate-900 border border-slate-700/80 text-slate-300">UI Design</span>
+            <span class="px-2.5 py-0.5 rounded text-xs bg-slate-900 border border-slate-700/80 text-slate-300">Accessibility</span>
+            <span class="px-2.5 py-0.5 rounded text-xs bg-slate-900 border border-slate-700/80 text-slate-300">CSS3</span>
           </div>
         </div>
-        <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
+        <div class="flex sm:flex-col items-center sm:items-end justify-between gap-3 shrink-0">
           <span class="text-xs text-slate-400">Posted 5d ago</span>
-          <a href="job-details.html" class="px-4 py-2 text-xs font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 rounded-lg">
+          <a href="job-details.html" class="px-4 py-2 text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition">
             View Details
           </a>
         </div>
       </article>
 
-      <!-- Job Item 4 -->
-      <article class="p-5 bg-slate-800 rounded-xl border border-slate-700 hover:border-slate-600 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <article class="p-5 bg-slate-800/60 border border-slate-700/80 rounded-xl hover:border-slate-600 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <div class="flex items-center gap-2 mb-1">
-            <span class="text-xs font-semibold px-2 py-0.5 rounded bg-sky-500/10 text-sky-400 border border-sky-500/20">GitHub</span>
-            <span class="text-xs text-slate-400">• Remote</span>
-            <span class="text-xs text-emerald-400 font-medium">• $50k - $65k</span>
+          <div class="flex items-center gap-2 mb-1.5 flex-wrap">
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">GitHub</span>
+            <span class="text-xs text-slate-400">&bull; Remote</span>
+            <span class="text-xs text-slate-300 font-medium">&bull; 215,000 – 280,000 ج.م / سنة</span>
           </div>
           <h2 class="text-lg font-bold text-white">Frontend Developer Intern</h2>
-          <p class="text-xs text-slate-400 mt-1">Summer internship program for university computer science and engineering students.</p>
+          <p class="text-xs text-slate-400 mt-1 leading-relaxed">Summer internship program for university computer science and engineering students.</p>
           <div class="flex flex-wrap gap-1.5 mt-3">
-            <span class="px-2 py-0.5 rounded text-[11px] bg-slate-900 text-slate-300">Git</span>
-            <span class="px-2 py-0.5 rounded text-[11px] bg-slate-900 text-slate-300">HTML/CSS</span>
-            <span class="px-2 py-0.5 rounded text-[11px] bg-slate-900 text-slate-300">JavaScript</span>
+            <span class="px-2.5 py-0.5 rounded text-xs bg-slate-900 border border-slate-700/80 text-slate-300">Git</span>
+            <span class="px-2.5 py-0.5 rounded text-xs bg-slate-900 border border-slate-700/80 text-slate-300">HTML/CSS</span>
+            <span class="px-2.5 py-0.5 rounded text-xs bg-slate-900 border border-slate-700/80 text-slate-300">JavaScript</span>
           </div>
         </div>
-        <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
+        <div class="flex sm:flex-col items-center sm:items-end justify-between gap-3 shrink-0">
           <span class="text-xs text-slate-400">Posted 1w ago</span>
-          <a href="job-details.html" class="px-4 py-2 text-xs font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 rounded-lg">
+          <a href="job-details.html" class="px-4 py-2 text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition">
             View Details
           </a>
         </div>
       </article>
-
     </section>
 
-    <!-- Simple Pagination -->
     <nav aria-label="Pagination" class="mt-8 flex justify-center items-center gap-2">
-      <a href="jobs.html" class="px-3 py-1.5 text-xs bg-slate-800 border border-slate-700 rounded text-slate-400 hover:text-white">Previous</a>
-      <span class="px-3 py-1.5 text-xs bg-sky-500 text-slate-950 font-bold rounded">1</span>
-      <a href="jobs.html" class="px-3 py-1.5 text-xs bg-slate-800 border border-slate-700 rounded text-slate-300 hover:text-white">2</a>
-      <a href="jobs.html" class="px-3 py-1.5 text-xs bg-slate-800 border border-slate-700 rounded text-slate-300 hover:text-white">3</a>
-      <a href="jobs.html" class="px-3 py-1.5 text-xs bg-slate-800 border border-slate-700 rounded text-slate-400 hover:text-white">Next</a>
+      <a href="jobs.html" class="px-3 py-1.5 text-xs bg-slate-800 border border-slate-700 rounded-md text-slate-400 hover:text-white transition">Previous</a>
+      <span class="px-3 py-1.5 text-xs bg-indigo-600 text-white font-bold rounded-md">1</span>
+      <a href="jobs.html" class="px-3 py-1.5 text-xs bg-slate-800 border border-slate-700 rounded-md text-slate-300 hover:text-white transition">2</a>
+      <a href="jobs.html" class="px-3 py-1.5 text-xs bg-slate-800 border border-slate-700 rounded-md text-slate-400 hover:text-white transition">Next</a>
     </nav>
-
   </main>
 
-  <!-- Simple Footer -->
-  <footer class="bg-slate-800 border-t border-slate-700 py-6 text-center text-xs text-slate-400 mt-12">
+  <footer class="bg-slate-900 border-t border-slate-800 py-6 text-xs text-slate-400 mt-12">
     <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p>&copy; 2026 RAK TECH - Student UI Web Project</p>
+      <p>&copy; 2026 RAK TECH. Built with HTML5 and Tailwind CSS.</p>
       <div class="flex gap-4">
-        <a href="index.html" class="hover:text-slate-200">Home</a>
-        <a href="dashboard.html" class="hover:text-slate-200">Dashboard</a>
-        <a href="jobs.html" class="hover:text-slate-200">Jobs</a>
-        <a href="pipeline.html" class="hover:text-slate-200">Pipeline</a>
+        <a href="index.html" class="hover:text-slate-200 transition">Home</a>
+        <a href="dashboard.html" class="hover:text-slate-200 transition">Dashboard</a>
+        <a href="jobs.html" class="hover:text-slate-200 transition">Jobs</a>
+        <a href="pipeline.html" class="hover:text-slate-200 transition">Pipeline</a>
       </div>
     </div>
   </footer>

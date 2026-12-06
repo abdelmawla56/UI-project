@@ -9,51 +9,44 @@
 </head>
 <body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col font-sans">
 
-  <!-- Simple Navigation Bar -->
-  <header class="bg-slate-800 border-b border-slate-700 sticky top-0 z-30">
-    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
-      <a href="index.html" class="flex items-center gap-2 text-xl font-bold text-white hover:text-sky-400">
-        <span class="w-8 h-8 rounded-lg bg-sky-500 text-slate-900 flex items-center justify-center font-black">R</span>
-        <span>RAK <span class="text-sky-400">TECH</span></span>
+  <header class="bg-slate-900/90 backdrop-blur border-b border-slate-800 sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2.5 text-white font-bold text-lg">
+        <span class="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold text-sm">RT</span>
+        <span>RAK <span class="text-indigo-400">TECH</span></span>
       </a>
 
-      <nav aria-label="Main Navigation" class="flex flex-wrap items-center gap-3 sm:gap-6 text-sm text-slate-300">
-        <a href="index.html" class="hover:text-white">Home</a>
-        <a href="dashboard.html" class="hover:text-white">Dashboard</a>
-        <a href="jobs.html" class="hover:text-white">Job Board</a>
-        <a href="pipeline.html" class="hover:text-white">Pipeline</a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+        <a href="index.html" class="hover:text-white transition">Home</a>
+        <a href="dashboard.html" class="hover:text-white transition">Dashboard</a>
+        <a href="jobs.html" class="hover:text-white transition">Job Board</a>
+        <a href="pipeline.html" class="hover:text-white transition">Pipeline</a>
       </nav>
 
       <div class="flex items-center gap-2">
-        <a href="index.html" class="text-xs text-slate-400 hover:text-white">
+        <a href="index.html" class="text-xs text-slate-400 hover:text-white transition">
           &larr; Back to Home
         </a>
       </div>
     </div>
   </header>
 
-  <!-- Main Auth Container -->
   <main class="flex-1 max-w-5xl mx-auto w-full px-4 py-12 flex flex-col justify-center">
-
-    <!-- Top Heading -->
-    <div class="text-center mb-8">
-      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Student & Developer Authentication</h1>
-      <p class="text-sm text-slate-400 mt-2">Sign in to your tracker or create a new free account</p>
+    <div class="text-center mb-10">
+      <h1 class="text-2xl sm:text-3xl font-bold text-white">Welcome to RAK TECH</h1>
+      <p class="text-sm text-slate-400 mt-2">Sign in to your tracker or create a new account to get started</p>
     </div>
 
-    <!-- Dual Form Grid: Sign In & Register -->
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
-
-      <!-- Box 1: Sign In -->
-      <section aria-labelledby="signin-heading" class="bg-slate-800 p-6 sm:p-8 rounded-xl border border-slate-700 shadow-md">
-        <div class="border-b border-slate-700 pb-4 mb-6">
-          <h2 id="signin-heading" class="text-xl font-bold text-white">Sign In to Your Account</h2>
+      <section aria-labelledby="signin-heading" class="bg-slate-800/60 p-6 sm:p-8 rounded-xl border border-slate-700/80">
+        <div class="border-b border-slate-700/80 pb-4 mb-6">
+          <h2 id="signin-heading" class="text-lg font-bold text-white">Sign In</h2>
           <p class="text-xs text-slate-400 mt-1">Access your saved jobs and applications</p>
         </div>
 
         <form action="dashboard.html" method="get" class="space-y-4">
           <div>
-            <label for="login-email" class="block text-xs font-semibold uppercase text-slate-300 mb-1">
+            <label for="login-email" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
               Email Address
             </label>
             <input 
@@ -61,17 +54,17 @@
               id="login-email" 
               name="email" 
               required 
-              placeholder="student@university.edu" 
-              class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500"
+              placeholder="student@university.edu.eg" 
+              class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition"
             >
           </div>
 
           <div>
-            <div class="flex justify-between items-center mb-1">
-              <label for="login-password" class="block text-xs font-semibold uppercase text-slate-300">
+            <div class="flex justify-between items-center mb-2">
+              <label for="login-password" class="block text-xs font-semibold uppercase tracking-wider text-slate-300">
                 Password
               </label>
-              <a href="#" class="text-xs text-sky-400 hover:underline">Forgot?</a>
+              <a href="#" class="text-xs text-indigo-400 hover:text-indigo-300">Forgot?</a>
             </div>
             <input 
               type="password" 
@@ -79,34 +72,33 @@
               name="password" 
               required 
               placeholder="••••••••" 
-              class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500"
+              class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition"
             >
           </div>
 
           <div class="flex items-center gap-2 pt-1">
-            <input type="checkbox" id="remember-me" class="rounded bg-slate-900 border-slate-700 text-sky-500 focus:ring-0">
+            <input type="checkbox" id="remember-me" class="rounded bg-slate-900 border-slate-700 text-indigo-500 focus:ring-0">
             <label for="remember-me" class="text-xs text-slate-400">Remember this device</label>
           </div>
 
           <button 
             type="submit" 
-            class="w-full py-2.5 mt-2 bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold rounded-lg text-sm transition"
+            class="w-full py-2.5 mt-2 bg-indigo-600 hover:bg-indigo-500 text-white font-medium rounded-lg text-sm transition"
           >
             Sign In
           </button>
         </form>
       </section>
 
-      <!-- Box 2: Register -->
-      <section aria-labelledby="register-heading" class="bg-slate-800 p-6 sm:p-8 rounded-xl border border-slate-700 shadow-md">
-        <div class="border-b border-slate-700 pb-4 mb-6">
-          <h2 id="register-heading" class="text-xl font-bold text-white">Create New Account</h2>
+      <section aria-labelledby="register-heading" class="bg-slate-800/60 p-6 sm:p-8 rounded-xl border border-slate-700/80">
+        <div class="border-b border-slate-700/80 pb-4 mb-6">
+          <h2 id="register-heading" class="text-lg font-bold text-white">Create Account</h2>
           <p class="text-xs text-slate-400 mt-1">Start tracking your career applications for free</p>
         </div>
 
         <form action="dashboard.html" method="get" class="space-y-4">
           <div>
-            <label for="reg-name" class="block text-xs font-semibold uppercase text-slate-300 mb-1">
+            <label for="reg-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
               Full Name
             </label>
             <input 
@@ -115,12 +107,12 @@
               name="name" 
               required 
               placeholder="e.g. Youssef Mohamed" 
-              class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500"
+              class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition"
             >
           </div>
 
           <div>
-            <label for="reg-email" class="block text-xs font-semibold uppercase text-slate-300 mb-1">
+            <label for="reg-email" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
               University / Personal Email
             </label>
             <input 
@@ -129,12 +121,12 @@
               name="reg_email" 
               required 
               placeholder="youssef@student.zewailcity.edu.eg" 
-              class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500"
+              class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition"
             >
           </div>
 
           <div>
-            <label for="reg-password" class="block text-xs font-semibold uppercase text-slate-300 mb-1">
+            <label for="reg-password" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
               Create Password
             </label>
             <input 
@@ -143,39 +135,36 @@
               name="reg_password" 
               required 
               placeholder="At least 8 characters" 
-              class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500"
+              class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition"
             >
           </div>
 
           <div class="flex items-center gap-2 pt-1">
-            <input type="checkbox" id="terms-agree" required class="rounded bg-slate-900 border-slate-700 text-sky-500 focus:ring-0">
+            <input type="checkbox" id="terms-agree" required class="rounded bg-slate-900 border-slate-700 text-indigo-500 focus:ring-0">
             <label for="terms-agree" class="text-xs text-slate-400">
-              I agree to the <a href="#" class="text-sky-400 underline">Terms of Service</a>
+              I agree to the <a href="#" class="text-indigo-400 underline">Terms of Service</a>
             </label>
           </div>
 
           <button 
             type="submit" 
-            class="w-full py-2.5 mt-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold rounded-lg text-sm transition"
+            class="w-full py-2.5 mt-2 bg-emerald-600 hover:bg-emerald-500 text-white font-medium rounded-lg text-sm transition"
           >
-            Create Free Account
+            Create Account
           </button>
         </form>
       </section>
-
     </div>
-
   </main>
 
-  <!-- Simple Footer -->
-  <footer class="bg-slate-800 border-t border-slate-700 py-6 text-center text-xs text-slate-400 mt-12">
+  <footer class="bg-slate-900 border-t border-slate-800 py-6 text-xs text-slate-400 mt-12">
     <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p>&copy; 2026 RAK TECH - Student UI Web Project</p>
+      <p>&copy; 2026 RAK TECH. Built with HTML5 and Tailwind CSS.</p>
       <div class="flex gap-4">
-        <a href="index.html" class="hover:text-slate-200">Home</a>
-        <a href="dashboard.html" class="hover:text-slate-200">Dashboard</a>
-        <a href="jobs.html" class="hover:text-slate-200">Jobs</a>
-        <a href="pipeline.html" class="hover:text-slate-200">Pipeline</a>
+        <a href="index.html" class="hover:text-slate-200 transition">Home</a>
+        <a href="dashboard.html" class="hover:text-slate-200 transition">Dashboard</a>
+        <a href="jobs.html" class="hover:text-slate-200 transition">Jobs</a>
+        <a href="pipeline.html" class="hover:text-slate-200 transition">Pipeline</a>
       </div>
     </div>
   </footer>

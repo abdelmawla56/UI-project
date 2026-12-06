@@ -9,100 +9,96 @@
 </head>
 <body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col font-sans">
 
-  <!-- Simple Navigation Bar -->
-  <header class="bg-slate-800 border-b border-slate-700 sticky top-0 z-30">
-    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
-      <a href="index.html" class="flex items-center gap-2 text-xl font-bold text-white hover:text-sky-400">
-        <span class="w-8 h-8 rounded-lg bg-sky-500 text-slate-900 flex items-center justify-center font-black">R</span>
-        <span>RAK <span class="text-sky-400">TECH</span></span>
+  <header class="bg-slate-900/90 backdrop-blur border-b border-slate-800 sticky top-0 z-30">
+    <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2.5 text-white font-bold text-lg">
+        <span class="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold text-sm">RT</span>
+        <span>RAK <span class="text-indigo-400">TECH</span></span>
       </a>
 
-      <nav aria-label="Main Navigation" class="flex flex-wrap items-center gap-3 sm:gap-6 text-sm text-slate-300">
-        <a href="index.html" class="hover:text-white">Home</a>
-        <a href="dashboard.html" class="hover:text-white">Dashboard</a>
-        <a href="jobs.html" class="hover:text-white">Job Board</a>
-        <a href="pipeline.html" class="hover:text-white">Pipeline</a>
-        <a href="add-application.html" class="hover:text-white">Add Job</a>
-        <a href="profile-settings.html" class="text-sky-400 font-semibold">Profile</a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+        <a href="index.html" class="hover:text-white transition">Home</a>
+        <a href="dashboard.html" class="hover:text-white transition">Dashboard</a>
+        <a href="jobs.html" class="hover:text-white transition">Job Board</a>
+        <a href="pipeline.html" class="hover:text-white transition">Pipeline</a>
+        <a href="profile-settings.html" class="text-indigo-400 font-medium">Profile</a>
       </nav>
 
       <div class="flex items-center gap-2">
-        <a href="auth.html" class="px-3 py-1.5 text-xs font-semibold bg-slate-700 hover:bg-slate-600 text-slate-300 rounded-lg">
+        <a href="auth.html" class="px-3.5 py-1.5 text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 rounded-lg transition">
           Sign Out
         </a>
       </div>
     </div>
   </header>
 
-  <!-- Profile & Settings Main Content -->
   <main class="flex-1 max-w-4xl mx-auto w-full px-4 py-8">
-
-    <!-- Header Section -->
     <div class="mb-8">
       <h1 class="text-2xl sm:text-3xl font-bold text-white">Student Profile & Settings</h1>
-      <p class="text-sm text-slate-400">Update your developer details and job search preferences</p>
+      <p class="text-sm text-slate-400 mt-1">Update your developer details and job search preferences</p>
     </div>
 
-    <!-- Profile Overview Card -->
-    <section class="bg-slate-800 p-6 rounded-xl border border-slate-700 mb-8 flex flex-col sm:flex-row items-center gap-6">
-      <div class="w-20 h-20 rounded-full bg-sky-500 text-slate-950 font-black text-2xl flex items-center justify-center shrink-0">
+    <section class="bg-slate-800/60 p-6 rounded-xl border border-slate-700/80 mb-8 flex flex-col sm:flex-row items-center gap-6">
+      <div class="w-16 h-16 rounded-full bg-indigo-600 text-white font-bold text-xl flex items-center justify-center shrink-0">
         YM
       </div>
       <div class="text-center sm:text-left flex-1">
         <h2 class="text-xl font-bold text-white">Youssef Mohamed</h2>
-        <p class="text-xs text-sky-400 font-semibold">Computer Science Student • Zewail City</p>
-        <p class="text-xs text-slate-400 mt-1">Aspiring Frontend & Full-Stack Web Developer • Class of 2026</p>
+        <p class="text-xs text-indigo-400 font-semibold mt-0.5">Computer Science Student &bull; Zewail City</p>
+        <p class="text-xs text-slate-400 mt-1">Aspiring Frontend & Full-Stack Web Developer &bull; Class of 2026</p>
       </div>
       <div>
-        <a href="dashboard.html" class="px-4 py-2 text-xs font-semibold bg-slate-700 hover:bg-slate-600 text-white rounded-lg">
+        <a href="dashboard.html" class="px-4 py-2 text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 rounded-lg transition">
           View Dashboard
         </a>
       </div>
     </section>
 
-    <!-- Settings Form Sections -->
-    <div class="space-y-8">
-
-      <!-- Form Section 1: Personal & Contact Information -->
-      <section class="bg-slate-800 p-6 rounded-xl border border-slate-700">
-        <h3 class="text-base font-bold text-white mb-4 border-b border-slate-700 pb-2">Personal Information</h3>
+    <div class="space-y-6">
+      <section class="bg-slate-800/60 p-6 rounded-xl border border-slate-700/80">
+        <h3 class="text-base font-bold text-white mb-4 border-b border-slate-700/80 pb-3">Personal Information</h3>
         <form class="space-y-4">
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label for="prof-name" class="block text-xs font-semibold uppercase text-slate-300 mb-1">Full Name</label>
-              <input type="text" id="prof-name" value="Youssef Mohamed" class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500">
+              <label for="prof-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Full Name</label>
+              <input type="text" id="prof-name" value="Youssef Mohamed" class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-indigo-500 transition">
             </div>
             <div>
-              <label for="prof-email" class="block text-xs font-semibold uppercase text-slate-300 mb-1">Email</label>
-              <input type="email" id="prof-email" value="youssef@student.zewailcity.edu.eg" class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500">
+              <label for="prof-email" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Email</label>
+              <input type="email" id="prof-email" value="youssef@student.zewailcity.edu.eg" class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-indigo-500 transition">
             </div>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label for="prof-university" class="block text-xs font-semibold uppercase text-slate-300 mb-1">University / Institute</label>
-              <input type="text" id="prof-university" value="University of Science and Technology, Zewail City" class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500">
+              <label for="prof-university" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">University / Institute</label>
+              <input type="text" id="prof-university" value="University of Science and Technology, Zewail City" class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-indigo-500 transition">
             </div>
             <div>
-              <label for="prof-grad" class="block text-xs font-semibold uppercase text-slate-300 mb-1">Graduation Year</label>
-              <input type="text" id="prof-grad" value="2026" class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500">
+              <label for="prof-grad" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Graduation Year</label>
+              <input type="text" id="prof-grad" value="2026" class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-indigo-500 transition">
             </div>
+          </div>
+
+          <div class="pt-3 flex justify-end">
+            <button type="button" class="px-5 py-2 text-xs font-semibold rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white transition">
+              Save Personal Info
+            </button>
           </div>
         </form>
       </section>
 
-      <!-- Form Section 2: Career Preferences -->
-      <section class="bg-slate-800 p-6 rounded-xl border border-slate-700">
-        <h3 class="text-base font-bold text-white mb-4 border-b border-slate-700 pb-2">Career Preferences</h3>
+      <section class="bg-slate-800/60 p-6 rounded-xl border border-slate-700/80">
+        <h3 class="text-base font-bold text-white mb-4 border-b border-slate-700/80 pb-3">Career Preferences</h3>
         <div class="space-y-4">
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label for="pref-role" class="block text-xs font-semibold uppercase text-slate-300 mb-1">Target Roles</label>
-              <input type="text" id="pref-role" value="Frontend Engineer, React Developer" class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500">
+              <label for="pref-role" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Target Roles</label>
+              <input type="text" id="pref-role" value="Frontend Engineer, React Developer" class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-indigo-500 transition">
             </div>
             <div>
-              <label for="pref-type" class="block text-xs font-semibold uppercase text-slate-300 mb-1">Preferred Work Mode</label>
-              <select id="pref-type" class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500">
+              <label for="pref-type" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Preferred Work Mode</label>
+              <select id="pref-type" class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-indigo-500">
                 <option selected>Remote Only</option>
                 <option>Hybrid</option>
                 <option>On-site</option>
@@ -112,55 +108,55 @@
           </div>
 
           <div>
-            <label for="resume-file" class="block text-xs font-semibold uppercase text-slate-300 mb-1">Upload Resume (PDF)</label>
-            <input type="file" id="resume-file" class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-xs text-slate-400 file:mr-4 file:py-1 file:px-3 file:rounded file:border-0 file:text-xs file:font-semibold file:bg-sky-500 file:text-slate-950 hover:file:bg-sky-400">
-            <p class="text-[11px] text-slate-400 mt-1">Current file: <span class="text-sky-400 font-medium">Youssef_Resume_2026.pdf</span> (Uploaded Oct 15)</p>
+            <label for="pref-salary" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Expected Salary Range (ج.م / شهر)</label>
+            <input type="text" id="pref-salary" value="20,000 – 35,000 ج.م" class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-indigo-500 transition">
+          </div>
+
+          <div>
+            <label for="resume-file" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Upload Resume (PDF)</label>
+            <input type="file" id="resume-file" class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-xs text-slate-400 file:mr-4 file:py-1 file:px-3 file:rounded file:border-0 file:text-xs file:font-semibold file:bg-indigo-600 file:text-white hover:file:bg-indigo-500">
+            <p class="text-[11px] text-slate-400 mt-1.5">Current file: <span class="text-indigo-400 font-medium">Youssef_Resume_2026.pdf</span> (Uploaded Oct 15)</p>
           </div>
         </div>
       </section>
 
-      <!-- Form Section 3: Notification Toggles -->
-      <section class="bg-slate-800 p-6 rounded-xl border border-slate-700">
-        <h3 class="text-base font-bold text-white mb-4 border-b border-slate-700 pb-2">Email Notifications</h3>
-        <div class="space-y-3">
-          <label class="flex items-center gap-3 cursor-pointer">
-            <input type="checkbox" checked class="rounded bg-slate-900 border-slate-700 text-sky-500 focus:ring-0">
+      <section class="bg-slate-800/60 p-6 rounded-xl border border-slate-700/80">
+        <h3 class="text-base font-bold text-white mb-4 border-b border-slate-700/80 pb-3">Email Notifications</h3>
+        <div class="space-y-4">
+          <label class="flex items-start gap-3 cursor-pointer">
+            <input type="checkbox" checked class="mt-0.5 rounded bg-slate-900 border-slate-700 text-indigo-500 focus:ring-0">
             <div>
               <p class="text-xs font-semibold text-white">Interview Reminders</p>
-              <p class="text-[11px] text-slate-400">Receive email alerts 24 hours prior to scheduled interviews</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Receive email alerts 24 hours prior to scheduled interviews</p>
             </div>
           </label>
 
-          <label class="flex items-center gap-3 cursor-pointer">
-            <input type="checkbox" checked class="rounded bg-slate-900 border-slate-700 text-sky-500 focus:ring-0">
+          <label class="flex items-start gap-3 cursor-pointer">
+            <input type="checkbox" checked class="mt-0.5 rounded bg-slate-900 border-slate-700 text-indigo-500 focus:ring-0">
             <div>
               <p class="text-xs font-semibold text-white">Weekly Progress Summary</p>
-              <p class="text-[11px] text-slate-400">Get a weekly email showing your application counts and pipeline updates</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Get a weekly email showing your application counts and pipeline updates</p>
             </div>
           </label>
         </div>
 
-        <!-- Save Button -->
-        <div class="mt-6 pt-4 border-t border-slate-700 flex justify-end gap-3">
-          <a href="dashboard.html" class="px-5 py-2 text-xs font-semibold rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950">
+        <div class="mt-6 pt-4 border-t border-slate-700/80 flex justify-end gap-3">
+          <a href="dashboard.html" class="px-5 py-2.5 text-xs font-semibold rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white transition">
             Save Preferences
           </a>
         </div>
       </section>
-
     </div>
-
   </main>
 
-  <!-- Simple Footer -->
-  <footer class="bg-slate-800 border-t border-slate-700 py-6 text-center text-xs text-slate-400 mt-12">
-    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p>&copy; 2026 RAK TECH - Student UI Web Project</p>
+  <footer class="bg-slate-900 border-t border-slate-800 py-6 text-xs text-slate-400 mt-12">
+    <div class="max-w-4xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>&copy; 2026 RAK TECH. Built with HTML5 and Tailwind CSS.</p>
       <div class="flex gap-4">
-        <a href="index.html" class="hover:text-slate-200">Home</a>
-        <a href="dashboard.html" class="hover:text-slate-200">Dashboard</a>
-        <a href="jobs.html" class="hover:text-slate-200">Jobs</a>
-        <a href="pipeline.html" class="hover:text-slate-200">Pipeline</a>
+        <a href="index.html" class="hover:text-slate-200 transition">Home</a>
+        <a href="dashboard.html" class="hover:text-slate-200 transition">Dashboard</a>
+        <a href="jobs.html" class="hover:text-slate-200 transition">Jobs</a>
+        <a href="pipeline.html" class="hover:text-slate-200 transition">Pipeline</a>
       </div>
     </div>
   </footer>

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,238 +8,184 @@
   <meta name="description" content="Form page to add and track a job application.">
   <link rel="stylesheet" href="css/tailwind.css">
 </head>
+
 <body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col font-sans">
 
-  <!-- Simple Navigation Bar -->
-  <header class="bg-slate-800 border-b border-slate-700 sticky top-0 z-30">
-    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
-      <a href="index.html" class="flex items-center gap-2 text-xl font-bold text-white hover:text-sky-400">
-        <span class="w-8 h-8 rounded-lg bg-sky-500 text-slate-900 flex items-center justify-center font-black">R</span>
-        <span>RAK <span class="text-sky-400">TECH</span></span>
+  <header class="bg-slate-900/90 backdrop-blur border-b border-slate-800 sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2.5 text-white font-bold text-lg">
+        <span
+          class="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold text-sm">RT</span>
+        <span>RAK <span class="text-indigo-400">TECH</span></span>
       </a>
 
-      <nav aria-label="Main Navigation" class="flex flex-wrap items-center gap-3 sm:gap-6 text-sm text-slate-300">
-        <a href="index.html" class="hover:text-white">Home</a>
-        <a href="dashboard.html" class="hover:text-white">Dashboard</a>
-        <a href="jobs.html" class="hover:text-white">Job Board</a>
-        <a href="pipeline.html" class="hover:text-white">Pipeline</a>
-        <a href="add-application.html" class="text-sky-400 font-semibold">Add Job</a>
-        <a href="profile-settings.html" class="hover:text-white">Profile</a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+        <a href="index.html" class="hover:text-white transition">Home</a>
+        <a href="dashboard.html" class="hover:text-white transition">Dashboard</a>
+        <a href="jobs.html" class="hover:text-white transition">Job Board</a>
+        <a href="pipeline.html" class="hover:text-white transition">Pipeline</a>
+        <a href="add-application.html" class="text-indigo-400 font-medium">Add Job</a>
+        <a href="profile-settings.html" class="hover:text-white transition">Profile</a>
       </nav>
 
-      <div class="flex items-center gap-2">
-        <a href="pipeline.html" class="px-3 py-1.5 text-xs font-semibold bg-slate-700 hover:bg-slate-600 text-white rounded-lg">
+      <div class="flex items-center gap-3">
+        <a href="pipeline.html"
+          class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-sm font-medium rounded-lg transition">
           View Pipeline
         </a>
       </div>
     </div>
   </header>
 
-  <!-- Form Page Main Content -->
   <main class="flex-1 max-w-6xl mx-auto w-full px-4 py-8">
-
-    <!-- Header -->
     <div class="mb-8">
       <h1 class="text-2xl sm:text-3xl font-bold text-white">Add Job Application</h1>
-      <p class="text-sm text-slate-400">Fill in the details below to add a new position to your tracker</p>
+      <p class="text-sm text-slate-400 mt-1">Fill in the details below to add a new position to your tracker</p>
     </div>
 
-    <!-- Main Grid: Form (2 cols) + Live Preview Card (1 col) -->
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-
-      <!-- Form Section -->
-      <section class="lg:col-span-2 bg-slate-800 p-6 rounded-xl border border-slate-700">
+      <section class="lg:col-span-2 bg-slate-800/60 p-6 sm:p-8 rounded-xl border border-slate-700/80">
         <form action="pipeline.html" method="get" class="space-y-6">
-
-          <!-- Row 1: Company & Job Title -->
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label for="company-name" class="block text-xs font-semibold uppercase text-slate-300 mb-1">
-                Company Name <span class="text-red-400">*</span>
+              <label for="company-name"
+                class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                Company Name <span class="text-rose-400">*</span>
               </label>
-              <input 
-                type="text" 
-                id="company-name" 
-                name="company" 
-                required 
-                placeholder="e.g. Google, Stripe, Local Tech" 
-                class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500"
-              >
+              <input type="text" id="company-name" name="company" required placeholder="e.g. Google, Stripe, Vodafone"
+                class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition">
             </div>
 
             <div>
-              <label for="job-title" class="block text-xs font-semibold uppercase text-slate-300 mb-1">
-                Job Title <span class="text-red-400">*</span>
+              <label for="job-title" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                Job Title <span class="text-rose-400">*</span>
               </label>
-              <input 
-                type="text" 
-                id="job-title" 
-                name="title" 
-                required 
-                placeholder="e.g. Junior Frontend Developer" 
-                class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500"
-              >
+              <input type="text" id="job-title" name="title" required placeholder="e.g. Junior Frontend Developer"
+                class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition">
             </div>
           </div>
 
-          <!-- Row 2: Stage & Location -->
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label for="pipeline-stage" class="block text-xs font-semibold uppercase text-slate-300 mb-1">
+              <label for="pipeline-stage"
+                class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
                 Application Stage
               </label>
-              <select 
-                id="pipeline-stage" 
-                name="stage" 
-                class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500"
-              >
-                <option value="saved">Saved / Wishlist</option>
+              <select id="pipeline-stage" name="stage"
+                class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-indigo-500">
+                <option value="saved">Saved</option>
                 <option value="applied" selected>Applied</option>
                 <option value="interviewing">Interviewing</option>
                 <option value="offer">Offer Received</option>
-                <option value="rejected">Rejected / Closed</option>
+                <option value="rejected">Rejected</option>
               </select>
             </div>
 
             <div>
-              <label for="job-location" class="block text-xs font-semibold uppercase text-slate-300 mb-1">
-                Workplace / Location
+              <label for="job-location"
+                class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                Location / Mode
               </label>
-              <input 
-                type="text" 
-                id="job-location" 
-                name="location" 
-                placeholder="e.g. Remote, Cairo, On-site" 
-                class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500"
-              >
+              <input type="text" id="job-location" name="location" placeholder="e.g. Remote, Cairo, Smart Village"
+                class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition">
             </div>
           </div>
 
-          <!-- Row 3: Salary & Application Date -->
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label for="salary" class="block text-xs font-semibold uppercase text-slate-300 mb-1">
-                Expected Salary / Range
+              <label for="salary" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                Expected Salary (ج.م)
               </label>
-              <input 
-                type="text" 
-                id="salary" 
-                name="salary" 
-                placeholder="e.g. $60k - $75k or 25,000 EGP" 
-                class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500"
-              >
+              <input type="text" id="salary" name="salary" placeholder="e.g. 25,000 – 35,000 ج.م / شهر"
+                class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition">
             </div>
 
             <div>
-              <label for="date-applied" class="block text-xs font-semibold uppercase text-slate-300 mb-1">
+              <label for="date-applied"
+                class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
                 Date Applied
               </label>
-              <input 
-                type="date" 
-                id="date-applied" 
-                name="date" 
-                value="2026-10-29" 
-                class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500"
-              >
+              <input type="date" id="date-applied" name="date" value="2026-10-29"
+                class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-indigo-500">
             </div>
           </div>
 
-          <!-- Row 4: Job URL -->
           <div>
-            <label for="job-url" class="block text-xs font-semibold uppercase text-slate-300 mb-1">
+            <label for="job-url" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
               Job Posting URL
             </label>
-            <input 
-              type="url" 
-              id="job-url" 
-              name="url" 
-              placeholder="https://company.com/careers/job-id" 
-              class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500"
-            >
+            <input type="url" id="job-url" name="url" placeholder="https://company.com/careers/job-id"
+              class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition">
           </div>
 
-          <!-- Row 5: Notes -->
           <div>
-            <label for="job-notes" class="block text-xs font-semibold uppercase text-slate-300 mb-1">
+            <label for="job-notes" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
               Notes & Next Steps
             </label>
-            <textarea 
-              id="job-notes" 
-              name="notes" 
-              rows="3" 
-              placeholder="Add notes about referral, interview rounds, or follow-up dates..." 
-              class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-sky-500"
-            ></textarea>
+            <textarea id="job-notes" name="notes" rows="3"
+              placeholder="Add notes about referrals, interview rounds, or follow-up tasks..."
+              class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition"></textarea>
           </div>
 
-          <!-- Form Buttons -->
-          <div class="pt-4 border-t border-slate-700 flex flex-wrap items-center gap-3">
-            <button 
-              type="submit" 
-              class="px-6 py-2.5 bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold rounded-lg text-sm"
-            >
+          <div class="pt-4 border-t border-slate-700/80 flex flex-wrap items-center gap-3">
+            <button type="submit"
+              class="px-6 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white font-medium rounded-lg text-sm transition">
               Save Application
             </button>
-            <a 
-              href="pipeline.html" 
-              class="px-5 py-2.5 bg-slate-700 hover:bg-slate-600 text-slate-300 font-semibold rounded-lg text-sm"
-            >
+            <a href="pipeline.html"
+              class="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 font-medium rounded-lg text-sm transition">
               Cancel
             </a>
           </div>
-
         </form>
       </section>
 
-      <!-- Right Column: Card Preview -->
       <aside class="space-y-6">
-        <div class="p-5 bg-slate-800 rounded-xl border border-slate-700">
-          <h2 class="text-sm font-bold text-white uppercase tracking-wider mb-3">Live Card Preview</h2>
-          <p class="text-xs text-slate-400 mb-4">This is how your application card will appear on the Kanban board:</p>
+        <div class="p-6 bg-slate-800/60 rounded-xl border border-slate-700/80">
+          <h2 class="text-sm font-bold text-white uppercase tracking-wider mb-2">Live Card Preview</h2>
+          <p class="text-xs text-slate-400 mb-4">How your application appears on the Kanban pipeline:</p>
 
-          <!-- Preview Card -->
-          <div class="p-4 bg-slate-900 rounded-lg border border-slate-700 shadow-sm space-y-3">
+          <div class="p-4 bg-slate-900/90 rounded-lg border border-slate-700 space-y-3">
             <div class="flex items-center justify-between">
-              <span class="text-xs font-bold text-sky-400">Acme Tech</span>
-              <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-sky-500/20 text-sky-300 border border-sky-500/30">
+              <span class="text-xs font-bold text-indigo-400">Acme Tech</span>
+              <span
+                class="px-2 py-0.5 rounded text-[10px] font-semibold bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">
                 Applied
               </span>
             </div>
-            <h3 class="text-sm font-bold text-white">Junior Frontend Developer</h3>
-            <p class="text-xs text-slate-400">Remote • $65,000</p>
+            <h3 class="text-sm font-semibold text-white">Junior Frontend Developer</h3>
+            <p class="text-xs text-slate-400">Remote &bull; 25,000 ج.م / شهر</p>
             <div class="pt-2 border-t border-slate-800 flex justify-between text-[11px] text-slate-400">
               <span>Applied: Today</span>
-              <span class="text-emerald-400">Active</span>
+              <span class="text-emerald-400 font-medium">Active</span>
             </div>
           </div>
         </div>
 
-        <!-- Help Info Box -->
-        <div class="p-4 bg-slate-800/60 rounded-xl border border-slate-700 text-xs text-slate-400 space-y-2">
+        <div class="p-5 bg-slate-800/40 rounded-xl border border-slate-700/80 text-xs text-slate-400 space-y-2">
           <p class="font-semibold text-slate-200">Tips for tracking:</p>
-          <ul class="list-disc list-inside space-y-1">
-            <li>Keep the job post URL saved in case the job listing gets closed.</li>
-            <li>Update your stage whenever a recruiter emails you.</li>
+          <ul class="list-disc list-inside space-y-1 text-slate-400">
+            <li>Save the job URL before the job posting expires.</li>
+            <li>Keep salary ranges updated in EGP for easy comparison.</li>
+            <li>Move cards as soon as you hear back from recruiters.</li>
           </ul>
         </div>
       </aside>
-
     </div>
-
   </main>
 
-  <!-- Simple Footer -->
-  <footer class="bg-slate-800 border-t border-slate-700 py-6 text-center text-xs text-slate-400 mt-12">
+  <footer class="bg-slate-900 border-t border-slate-800 py-6 text-xs text-slate-400 mt-12">
     <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p>&copy; 2026 RAK TECH - Student UI Web Project</p>
+      <p>&copy; 2026 RAK TECH. Built with HTML5 and Tailwind CSS.</p>
       <div class="flex gap-4">
-        <a href="index.html" class="hover:text-slate-200">Home</a>
-        <a href="dashboard.html" class="hover:text-slate-200">Dashboard</a>
-        <a href="jobs.html" class="hover:text-slate-200">Jobs</a>
-        <a href="pipeline.html" class="hover:text-slate-200">Pipeline</a>
+        <a href="index.html" class="hover:text-slate-200 transition">Home</a>
+        <a href="dashboard.html" class="hover:text-slate-200 transition">Dashboard</a>
+        <a href="jobs.html" class="hover:text-slate-200 transition">Jobs</a>
+        <a href="pipeline.html" class="hover:text-slate-200 transition">Pipeline</a>
       </div>
     </div>
   </footer>
 
 </body>
+
 </html>
